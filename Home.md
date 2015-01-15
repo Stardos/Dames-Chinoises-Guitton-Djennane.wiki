@@ -68,6 +68,20 @@ _**Fonctions**_ :
 
 ### _Pions :_
 
+_**Structures**_ : 
+
+* typedef struct pion : 
+    + Structure qui contient les coordonnées d'un pion, d'une case etc... {x,y};
+
+* typedef struct Groupe_pions
+    + Structure qui permet de regrouper l'ensemble des pions d'une même couleur.
+        - char couleur : une lettre permettant de donner la couleur au groupe.
+        - pion pos_pions[ 10 ] : Tableau qui stocke les coordonnées des 10 pions de même couleur.
+        - pion label[ 2 ][ 10 ] : On stocke les coordonnées des deux branches dans lequels les pions sont autorisé à circuler.
+        - pion coup_possible[ 10 ][ 6 ] : A chaque tour un joueur possède un ensemble au miximum de 6 coup pour chacun de ses 10 pions, que l'on stocke ici.
+        - pion sommet : On mémorise les coordonnées du sommet de la branche que doit atteindre ce groupe.
+* Groupe_pions Groupe[ 6 ] : 
+
 ### _IA :_
 
 ### _main :_
