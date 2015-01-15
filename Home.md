@@ -80,7 +80,17 @@ _**Structures**_ :
         - pion label[ 2 ][ 10 ] : On stocke les coordonnées des deux branches dans lequels les pions sont autorisé à circuler.
         - pion coup_possible[ 10 ][ 6 ] : A chaque tour un joueur possède un ensemble au miximum de 6 coup pour chacun de ses 10 pions, que l'on stocke ici.
         - pion sommet : On mémorise les coordonnées du sommet de la branche que doit atteindre ce groupe.
+
 * Groupe_pions Groupe[ 6 ] : 
+    + Contient l'ensemble des groupe de pions dans une partie : 
+        - Les indices allant de 0 à 2 sont ceux du joueur 1, et ceux allant de 3 à 5 sont ceux du joueur 2.
+        - On notera que une couleur est associé à une autre, en effet deux couleurs sont complémentaires sur le plateau de jeu, disons que le joueur 1 à des pion rouge et bien ils devront allez dans la branche des pions verts du joueur 2.
+        - Pour cette raison les couples sont fait de la facçon suivante si l'indice est i pour un joueur le groupe complémentaire aura l'indice i-5.
+
+* char couleur[ 6 ] : 
+    + Dans ce tableau on va retrouver les 6 couleurs possibles pour un pion ( il s'agit d'un caractère qui permet de différencier les différents groupe de pion sur le Plateau_graph).
+    + Ici encore on a aura les 3 premiers indices pour le joueur 1 et les 3 autres pour le joueur 2 (avec toujours la relation de couleur complémentaire, traduite par les indices : i et i-5).
+
 
 ### _IA :_
 
