@@ -50,7 +50,21 @@ _**Fonctions**_ :
     + On remplie ensuite les lignes impaires (idem).
 
 * plateau_en_cours( Groupe_pions nom) : 
-   + 
+    + Prend en paramètre un groupe de pion.
+    + Pour les 10 pions on les places sur le Plateau (on met un 2 à leur position).
+    + Pour les 10 pions on les places sur le Plateau_graph (on met la lettre de la couleur : nom.couleur). 
+
+* init_pion_plateau( int n) : 
+    + On met tous les pions sur Plateau et Palteau_graph. (Seulement fait au début d'une partie).
+
+* void affiche( int n, Handle h, WORD wOldColorAttrs) : 
+    + On parcours l'ensemble du plateau graphique.
+    + On regarde pour l'ensemble des groupes : 
+        - Si la case contient un pion d'un jour ( Plateau_graph[L][C] == Groupe[i].couleur ).
+        - On mémorise la couleur ( color = affichage_couleur[i]), tableau qui contient toutes les couleurs selon le numéro du groupe qui est l'indice i ).
+        - On mémorise l'indice du groupe ( groupe = i ).
+    + Si on a rencontré un pion, on cherche le numéro de ce pion, puis on remplace la lettre par le numéro du pion, dans la couleur sauvegardée.
+    + Sinon on affiche la case normalement.
 
 ### _Pions :_
 
