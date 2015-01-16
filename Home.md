@@ -91,6 +91,26 @@ _**Structures**_ :
     + Dans ce tableau on va retrouver les 6 couleurs possibles pour un pion ( il s'agit d'un caractère qui permet de différencier les différents groupe de pion sur le Plateau_graph).
     + Ici encore on a aura les 3 premiers indices pour le joueur 1 et les 3 autres pour le joueur 2 (avec toujours la relation de couleur complémentaire, traduite par les indices : i et i-5).
 
+_**Fonctions**_ : 
+
+* pion saut(pion dep, pion obstacle) : 
+
+* pion Deplacement_test( pion pos_pion, pion dir) : 
+
+* int test_branche(pion coord, int num_groupe) : 
+
+* void coup_possible_pion (int i, int k ) : 
+
+* void Tri_coups (int i, int k) : 
+
+* void jouer (int i, int k, pion arri) : 
+
+* int Deplacement (char coul, int num_pion) :
+
+* void init_pions_label(int num_couleur) : 
+
+* void init_groupes (int n) : 
+
 
 ### _IA :_
 
